@@ -1,6 +1,6 @@
 # Entity Matching using Decision Models
 
-This repository contains the code, prompts, configurations, data, and aggregated results of the paper *Entity Matching using Decision Models*.
+This repository contains the code, prompts, configurations, data, and aggregated results of the paper [Entity Matching using Decision Models](https://arxiv.org/abs/2610.34626).
 
 Decision models are pre-trained language models that return probabilities for predefined answer options instead of generated text. The paper evaluates six decision models on eight entity matching benchmarks in three settings: alone without task-specific training data, in model cascades with frontier LLMs, and with development sets of record pairs labeled by a frontier LLM.
 

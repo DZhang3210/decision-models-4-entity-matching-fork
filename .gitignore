@@ -224,3 +224,11 @@ __marimo__/
 .venv/
 runs/
 logs/
+
+# Local tooling and working files
+.vscode/
+artifacts/
+paper_sources_debug/
+
+# Spreadsheet exports of data/ (duplicates of the JSON splits)
+/tables/
